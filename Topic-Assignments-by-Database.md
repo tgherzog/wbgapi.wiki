@@ -43,7 +43,7 @@ df.replace(np.nan, '-').sort_index(axis=1)
 
 
 
-
+<small>
 <div>
 <table border="1" class="dataframe">
   <thead>
@@ -1427,7 +1427,7 @@ df.replace(np.nan, '-').sort_index(axis=1)
   </tbody>
 </table>
 </div>
-
+</small>
 
 
 
